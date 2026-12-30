@@ -4,6 +4,8 @@
 
 **Japanese dictation for Windows. What you say is written into the field that has the text cursor.**
 
+It is an all-in-one AI dictation program. It uses the 4-bit version of the Japanese speech recognition AI Haas-ja v1.5, and the AI model and the parts that run it come in one zip. That makes the download large, about 550 MB, but there is no AI to set up separately and no online AI service to sign up for. The AI runs on the CPU, not on a GPU, so no graphics card is needed.
+
 You speak Japanese, check the text in a small window, press the button, and it goes into ChatGPT, Claude, Notepad or any other field that takes a paste. Speech is turned into text entirely on your own computer. Neither your voice nor your text is sent anywhere.
 
 ![The window in which you check the text](docs/body.png)
