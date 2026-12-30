@@ -1,0 +1,82 @@
+Uchigiki
+Copyright 2026 Uchigiki contributors
+
+The files of Uchigiki are licensed under the Apache License, Version 2.0, see
+LICENSE: install.py, the manuals, the pictures and the folder "program", but
+not "program/engine", "licenses" and "parts".
+
+program/engine
+  haas.py, packing.py, speaker.py, LICENSE and NOTICE are unchanged files of
+  "Haas-ja v1.5 Ternary & 4bit", Copyright 2026 Studio Yebisu
+  https://huggingface.co/StudioYebisu-ship-it/Haas-ja-v1.5-Ternary-4bit
+  an unofficial modification of Haas-ja-v1.5 by Third Intelligence
+  https://huggingface.co/third-intelligence/Haas-ja-v1.5
+  Both are under the Apache License, Version 2.0. Their own notices are in
+  program/engine/NOTICE and program/engine/LICENSE. The latter also has the
+  terms of the network in speaker.py, which comes from ReDimNet2 (MIT):
+  Copyright (c) 2026 Palabra.ai, Copyright (c) 2024 ID R&D, Inc.
+
+program/uchigiki.py
+  Written for Uchigiki. Its lists of words and of the readings of names were
+  put together for it with the help of AI. As far as is known, nothing in them
+  was copied from a dictionary or another data set. How other words are read is
+  asked of Windows while the program runs.
+
+program/uchigiki_audio.py
+  Written for Uchigiki on the basis of these files: it loads the same weights
+  in another way (8 bits in memory) and looks for registered words in the
+  scores of the recogniser.
+
+program/uchigiki_voice.py
+  Written for Uchigiki. It runs speaker.py to listen to one voice first.
+
+parts
+  This folder is only in Uchigiki-<version>.zip. It holds the files of other
+  publishers, unchanged: the weights of Haas-ja v1.5 Ternary & 4bit, Python,
+  PyTorch and seven libraries. If one is not there, install.py fetches it from
+  its publisher. They are NOT under the licence of Uchigiki. Each keeps its own
+  licence: licenses/README.md names them and has the texts that are not inside
+  the files themselves.
+
+  One more file, haas-ja-speaker.safetensors, tells voices apart. It holds the
+  weights of ReDimNet2-B6 by Palabra.ai, Copyright (c) 2026 Palabra.ai, MIT
+  License (licenses/redimnet2/LICENSE.txt)
+  https://github.com/PalabraAI/redimnet2
+  The file was taken out of Haas-ja-v1.5.nemo by Third Intelligence, Apache
+  License, Version 2.0, of which these weights are a part
+  https://huggingface.co/third-intelligence/Haas-ja-v1.5
+  Changed: they were saved in another format (safetensors), under shorter
+  names and without the counters of the training. No number was changed. They
+  come from b6-vb2+vox2+cnc2_v0-lm.pt, release v1.0.0 of ReDimNet2; compared
+  with that file one table differs, a filter that is calculated and not
+  learned. The network was trained with VoxBlink2, VoxCeleb2 and
+  CN-Celeb. The authors of VoxBlink2 write of their own model that no commercial
+  application is allowed, because it was trained with VoxBlink2 and VoxCeleb
+  (https://voxblink2.github.io/). Palabra.ai and Third Intelligence do not name
+  such a limit, and whether it reaches ReDimNet2 is not clear. Whoever wants to
+  use Uchigiki commercially should look into this, or leave this file out, see
+  licenses/README.md: everything but the switch for one's own voice works
+  without it.
+
+  Some files in "parts" contain parts that are free of charge, but not open
+  source:
+
+  - Microsoft Distributable Code, Copyright Microsoft Corporation: in the
+    Python package (vcruntime140.dll, vcruntime140_1.dll and code linked into
+    its programs and libraries), in numpy (msvcp140), and in sounddevice and
+    uiautomation (code linked into their libraries).
+  - Intel oneAPI Math Kernel Library and Intel OpenMP Runtime Library,
+    Copyright Intel Corporation: in PyTorch (torch_cpu.dll, libiomp5md.dll,
+    libiompstubs5md.dll).
+
+  By installing them or passing them on you agree to their terms:
+  - Microsoft: the section "Additional Conditions for this Windows binary
+    build" in the LICENSE.txt of the Python package. Among them: do not alter
+    the notices of Microsoft, do not use its trademarks in the names of
+    programs or to suggest an endorsement, do not pass this code on to run on
+    other platforms than those of Microsoft, do not include it in malicious,
+    deceptive or unlawful programs.
+  - Intel: the Intel Simplified Software License in licenses/intel. Among them:
+    pass the files on only unchanged and together with these terms, do not
+    reverse engineer, decompile or disassemble them, do not use the name of
+    Intel to endorse a product.

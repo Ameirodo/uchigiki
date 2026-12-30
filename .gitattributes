@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+# Their SHA-256 is checked: not one byte may change.
+program/engine/* -text
