@@ -248,10 +248,10 @@ ChatGPT、Claude、Codex、Antigravity、Gemini、ブラウザーの入力欄、
 
 打聞は、次の方々が公開してくださったものに助けられて、形になりました。心から感謝します。
 
-- **Third Intelligence** — 音声認識のモデル [Haas-ja v1.5](https://huggingface.co/third-intelligence/Haas-ja-v1.5) を公開してくださいました。打聞の聞き取りは、このモデルに支えられています。
-- **Studio Yebisu** — Haas-ja v1.5 を4ビットに縮めた[版](https://huggingface.co/StudioYebisu-ship-it/Haas-ja-v1.5-Ternary-4bit)を公開してくださいました。おかげで、聞き取りの部品まで一つの zip にまとめられました。
-- **Palabra.ai** — [ReDimNet2](https://github.com/PalabraAI/redimnet2) を公開してくださったおかげで、自分の声を優先して書けるようになりました。
-- **Rio｜クウキデザインさん** — 公開されている[動画](https://www.youtube.com/watch?v=BGQq1R9LOnM)（[記事](https://note.com/kuukidesign/n/n2d1a9f63ac98)の無料の部分にもあります）で見た、画面の真ん中の下に小さく置かれた窓を、打聞の窓の置き場所の参考にしました。
+- **Third Intelligence 様** — 音声認識のモデル [Haas-ja v1.5](https://huggingface.co/third-intelligence/Haas-ja-v1.5) を公開してくださいました。打聞の聞き取りは、このモデルに支えられています。
+- **Studio Yebisu 様** — Haas-ja v1.5 を4ビットに縮めた[版](https://huggingface.co/StudioYebisu-ship-it/Haas-ja-v1.5-Ternary-4bit)を公開してくださいました。おかげで、聞き取りの部品まで一つの zip にまとめられました。
+- **Palabra.ai 様** — [ReDimNet2](https://github.com/PalabraAI/redimnet2) を公開してくださったおかげで、自分の声を優先して書けるようになりました。
+- **Rio｜クウキデザイン様** — 公開されている[動画](https://www.youtube.com/watch?v=BGQq1R9LOnM)（[記事](https://note.com/kuukidesign/n/n2d1a9f63ac98)の無料の部分にもあります）で見た、画面の真ん中の下に小さく置かれた窓を、打聞の窓の置き場所の参考にしました。
 
 Python、PyTorch、NumPy をはじめ、部品を作り続けている方々にも感謝します。
 
