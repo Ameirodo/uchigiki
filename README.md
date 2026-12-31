@@ -333,9 +333,9 @@ Windowsの機能「スマート アプリ コントロール」などが打聞�
 
 打聞は、次の方々が公開してくださったものに助けられて、形になりました。心から感謝します。
 
-- **Third Intelligence 氏**は、音声認識のモデル[Haas-ja v1.5](https://huggingface.co/third-intelligence/Haas-ja-v1.5)を公開してくださいました。打聞の聞き取りは、このモデルに支えられています。
+- **Third Intelligence**は、音声認識のモデル[Haas-ja v1.5](https://huggingface.co/third-intelligence/Haas-ja-v1.5)を公開してくださいました。打聞の聞き取りは、このモデルに支えられています。
 - **Studio Yebisu 氏**は、Haas-ja v1.5を4ビットに縮めた[版](https://huggingface.co/StudioYebisu-ship-it/Haas-ja-v1.5-Ternary-4bit)を公開してくださいました。おかげで、聞き取りの部品まで一つのzipにまとめられました。
-- **Palabra.ai 氏**が[ReDimNet2](https://github.com/PalabraAI/redimnet2)を公開してくださったおかげで、自分の声を優先して書けるようになりました。
+- **Palabra.ai**が[ReDimNet2](https://github.com/PalabraAI/redimnet2)を公開してくださったおかげで、自分の声を優先して書けるようになりました。
 - **Rio｜クウキデザイン 氏**が公開されている[動画](https://www.youtube.com/watch?v=BGQq1R9LOnM)で、画面の真ん中の下に小さく置かれたウィンドウを見て、打聞のウィンドウの場所の参考にしました。この動画は、[記事](https://note.com/kuukidesign/n/n2d1a9f63ac98)の無料の部分にもあります。
 
 Python、PyTorch、NumPyをはじめ、部品を作り続けている方々にも感謝します。
